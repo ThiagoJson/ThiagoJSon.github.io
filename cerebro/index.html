@@ -1,0 +1,154 @@
+<!-- © 2026 Thiago Martins · BRAIN·THIAGO · Todos os direitos reservados. Cópia, redistribuição ou uso comercial proibidos sem autorização. -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta name="copyright" content="© 2026 Thiago Martins · BRAIN·THIAGO · Todos os direitos reservados. Cópia, redistribuição ou uso comercial proibidos sem autorização."><style>body{-webkit-user-select:none;user-select:none}input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}</style><script>(function(){var p=function(e){e.preventDefault()},ok=function(t){return t&&t.closest&&t.closest('input,textarea,[contenteditable]')};document.addEventListener('contextmenu',p);document.addEventListener('dragstart',p);document.addEventListener('selectstart',function(e){if(!ok(e.target))p(e)});document.addEventListener('copy',function(e){if(!ok(document.activeElement))p(e)});document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase(),c=e.ctrlKey||e.metaKey;if(e.key==='F12'||(c&&(k==='u'||k==='s'||k==='p'))||(c&&e.shiftKey&&(k==='i'||k==='j'||k==='c'))){e.preventDefault();e.stopPropagation()}},true)})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BRAIN·THIAGO · Central Neuro Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="qg.css">
+<link rel="stylesheet" href="tema-brain.css">
+<link rel="stylesheet" href="shell-brain.css">
+<link rel="stylesheet" href="abas-chrome.css">
+<link rel="stylesheet" href="empresa.css">
+<link rel="stylesheet" href="demo.css?v=30">
+</head>
+<body>
+<div class="cromo">
+<div class="faixa">
+  <div class="marca"><span class="pulso"></span><b>BRAIN·THIAGO</b></div>
+<nav class="abas">
+  <button data-aba="mapa" class="on">Cérebro</button>
+  <button data-aba="dinheiro">Dinheiro</button>
+  <button data-aba="dropshipping">Dropshipping 🏆</button>
+  <button data-aba="marketing">Marketing 📣</button>
+  <button data-aba="monetizacao">Monetização</button>
+  <button data-aba="empresa">Empresa</button>
+  <button data-aba="fabrica">Fábrica</button>
+  <button data-aba="areas">Áreas da vida</button>
+  <button data-aba="skills">Skills</button>
+  <button data-aba="edicao">Edição 🎛️</button>
+  <button data-aba="x1">X1 🤝</button>
+  <button data-aba="scripts">Scripts</button>
+  <button data-aba="lab">LAB ◈</button>
+  <button data-aba="avatares">Avatares</button>
+  <span class="sep"></span>
+  <button data-aba="vozes">Vozes</button>
+  <button data-aba="paperclip">Paperclip</button>
+  <button data-aba="n8n">n8n</button>
+  <a class="fora" href="#">Escritório 3D<svg viewBox="0 0 10 10"><path d="M3 2h5v5M8 2 2 8"/></svg></a>
+  <button class="fora" id="abrirCyberdeck" type="button">Cyberdeck<svg viewBox="0 0 10 10"><path d="M3 2h5v5M8 2 2 8"/></svg></button>
+</nav>
+</div>
+<div class="ferramentas">
+  <button class="bt" id="btVoltar" type="button" title="Voltar"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+  <button class="bt" id="btAvancar" type="button" title="Avançar"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+  <button class="bt" id="btRecarregar" type="button" title="Recarregar esta aba"><svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3"/></svg></button>
+  <label class="omni"><span class="o-ico"></span><span class="end"></span><input type="text" spellcheck="false" autocomplete="off" placeholder="Ir para a aba… (digite o nome)"><span class="selo"></span><kbd>Ctrl L</kbd><div class="sugest"></div></label>
+  <div class="relogio" id="relogioBrain"></div>
+</div>
+</div>
+<div id="aviso" role="status"></div>
+<div id="tarefa"></div>
+
+<main>
+  <section id="aba-mapa" class="aba on"><iframe id="mapaFrame" title="Cérebro"></iframe></section>
+  <section id="aba-dinheiro" class="aba"></section>
+  <section id="aba-dropshipping" class="aba"></section>
+  <section id="aba-marketing" class="aba"></section>
+  <section id="aba-monetizacao" class="aba"></section>
+  <section id="aba-empresa" class="aba"></section>
+  <section id="aba-fabrica" class="aba"></section>
+  <section id="aba-areas" class="aba"></section>
+  <section id="aba-skills" class="aba"></section>
+  <section id="aba-edicao" class="aba"></section>
+  <section id="aba-x1" class="aba"></section>
+  <section id="aba-scripts" class="aba"></section>
+  <section id="aba-lab" class="aba"></section>
+  <section id="aba-avatares" class="aba"></section>
+  <section id="aba-vozes" class="aba"></section>
+  <section id="aba-paperclip" class="aba"></section>
+  <section id="aba-n8n" class="aba"></section>
+</main>
+<script src="demo.js?v=28"></script>
+<script src="abas-chrome.js"></script>
+<script src="app_celular.js?v=1"></script>
+<!-- 09/12/2026: carta de apresentação do Cérebro experimental (v2: maior, com movimento; some ao fechar) -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+#carta{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;
+  background:radial-gradient(ellipse at 50% 40%,rgba(20,60,140,.35),rgba(2,6,13,.92) 70%);backdrop-filter:blur(8px);
+  animation:cFundo .6s ease both;font-family:Montserrat,Inter,system-ui,sans-serif}
+#carta.saindo{animation:cFundoSai .45s ease both}
+#carta.fora{display:none}
+#carta .moldura{position:relative;width:min(820px,100%);border-radius:26px;padding:2px;overflow:hidden;
+  animation:cEntra .9s cubic-bezier(.2,.9,.25,1.15) both;box-shadow:0 0 0 1px rgba(96,165,250,.15),0 30px 90px rgba(0,0,0,.6),0 0 120px rgba(37,99,235,.35)}
+#carta.saindo .moldura{animation:cSai .45s ease both}
+#carta .moldura::before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 0deg,transparent 0 55%,#38bdf8 65%,#2563eb 72%,#a78bfa 78%,transparent 88%);animation:cGira 5s linear infinite}
+#carta .cx{position:relative;border-radius:24px;padding:52px 56px 44px;overflow:hidden;
+  background:linear-gradient(155deg,#0c1f3f 0%,#071328 45%,#040a16 100%);color:#cbd5e1}
+#carta canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+#carta .cx>*:not(canvas):not(.x){position:relative}
+#carta .x{position:absolute;top:18px;right:20px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(148,163,184,.25);
+  background:rgba(15,23,42,.6);color:#cbd5e1;font-size:24px;cursor:pointer;line-height:1;transition:.25s;z-index:2}
+#carta .x:hover{transform:rotate(90deg);color:#fff;border-color:#60a5fa;box-shadow:0 0 18px rgba(96,165,250,.5)}
+#carta .tags{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+#carta .tag{background:linear-gradient(90deg,#1d4ed8,#3b82f6);color:#fff;font-size:13px;font-weight:800;letter-spacing:.14em;padding:7px 14px;border-radius:6px;box-shadow:0 0 20px rgba(59,130,246,.5)}
+#carta .cat{display:flex;align-items:center;gap:9px;font-size:13px;letter-spacing:.2em;color:#93c5fd;font-weight:700}
+#carta .cat i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:cPulso 1.8s infinite}
+#carta h2{margin:0 0 22px;font-size:clamp(40px,7vw,68px);line-height:1.02;font-weight:900;letter-spacing:-.02em;
+  background:linear-gradient(100deg,#fff 0%,#fff 38%,#93c5fd 50%,#fff 62%,#fff 100%);background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:cBrilho 4.5s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(96,165,250,.35))}
+#carta .apres{font-size:clamp(18px,2.3vw,22px);line-height:1.5;color:#f1f5f9;font-weight:600;margin:0 0 20px;padding:4px 0 4px 20px;border-left:4px solid;border-image:linear-gradient(#38bdf8,#2563eb) 1}
+#carta .apres b{color:#7dd3fc}
+#carta p.desc{font-size:clamp(15px,1.8vw,17.5px);line-height:1.65;margin:0 0 34px;color:#a5b4c8;font-weight:500}
+#carta .bts{display:flex;flex-wrap:wrap;gap:16px}
+#carta .bts a,#carta .bts button{position:relative;overflow:hidden;flex:1 1 230px;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;
+  font-family:inherit;font-weight:900;font-size:16px;letter-spacing:.08em;padding:20px 24px;border-radius:14px;cursor:pointer;border:0;transition:transform .25s,box-shadow .25s}
+#carta .bts a::after,#carta .bts button::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:cVarre 3.6s ease-in-out infinite}
+#carta .web{background:linear-gradient(180deg,#ffffff,#cbd5e1);color:#0b1220;box-shadow:0 10px 30px rgba(148,197,253,.25)}
+#carta .baixar{background:rgba(15,30,60,.7);color:#e2e8f0;box-shadow:inset 0 0 0 2px #3b82f6}
+#carta .baixar::after{animation-delay:1.8s!important;opacity:.4}
+#carta .bts a:hover,#carta .bts button:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 40px rgba(59,130,246,.45)}
+#carta .renda{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px;padding:18px 22px;border-radius:14px;text-decoration:none;
+  background:linear-gradient(90deg,rgba(251,191,36,.12),rgba(251,191,36,.03));box-shadow:inset 0 0 0 1px rgba(251,191,36,.35);color:#fde68a;font-weight:800;font-size:clamp(15px,1.9vw,18px);transition:.25s}
+#carta .renda span{font-size:13px;letter-spacing:.16em;color:#fbbf24;font-weight:800}
+#carta .renda em{font-style:normal;font-size:22px;transition:transform .25s}
+#carta .renda:hover{background:linear-gradient(90deg,rgba(251,191,36,.22),rgba(251,191,36,.06));box-shadow:inset 0 0 0 1px #fbbf24,0 0 30px rgba(251,191,36,.25)}
+#carta .renda:hover em{transform:translateX(6px)}
+#carta .sobe{opacity:0;animation:cSobe .7s cubic-bezier(.2,.8,.2,1) both}
+#carta .d1{animation-delay:.35s}#carta .d2{animation-delay:.5s}#carta .d3{animation-delay:.65s}#carta .d4{animation-delay:.8s}#carta .d5{animation-delay:.95s}#carta .d6{animation-delay:1.1s}
+@keyframes cFundo{from{opacity:0}to{opacity:1}}
+@keyframes cFundoSai{to{opacity:0}}
+@keyframes cEntra{from{opacity:0;transform:translateY(40px) scale(.92);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@keyframes cSai{to{opacity:0;transform:translateY(-20px) scale(.96);filter:blur(6px)}}
+@keyframes cGira{to{transform:rotate(360deg)}}
+@keyframes cSobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes cBrilho{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+@keyframes cVarre{0%,60%{left:-80%}100%{left:140%}}
+@keyframes cPulso{0%{box-shadow:0 0 0 0 rgba(34,197,94,.7)}70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+@media(max-width:560px){#carta .cx{padding:40px 24px 28px}#carta .tags{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){#carta *,#carta{animation:none!important}#carta .sobe{opacity:1}}
+</style>
+<div id="carta" role="dialog" aria-modal="true" aria-labelledby="cartaTit">
+  <div class="moldura">
+    <div class="cx">
+      <canvas id="cartaRede" aria-hidden="true"></canvas>
+      <button class="x" type="button" aria-label="Fechar">×</button>
+      <div class="tags sobe d1"><span class="tag">CÉREBRO</span><span class="cat"><i></i>EXPERIMENTAL · GRATUITO</span></div>
+      <h2 id="cartaTit" class="sobe d2">Cérebro Digital</h2>
+      <p class="apres sobe d3">Este modelo é um <b>cérebro experimental gratuito</b>. Você pode baixar ou usar aqui na web, à vontade: clique, abra as abas, mexa nos neurônios.</p>
+      <p class="desc sobe d4">A rede neural que eu criei pra rodar como empresa autossuficiente — memória viva, protocolo cognitivo e nenhum limite pro que dá pra construir. Você pega a base limpa, molda pra sua realidade e conecta o que sabe pra gerar renda.</p>
+      <div class="bts sobe d5">
+        <button class="web" type="button">USAR NA WEB <span>»</span></button>
+        <a class="baixar" href="cerebro-experimental.zip" download>BAIXAR VERSÃO GRATUITA <span>⤓</span></a>
+      </div>
+      <a class="renda sobe d6" id="linkRenda" href="#"><div><span>VERSÕES QUE GERAM RENDA</span><br><b id="rendaTxt">Clique aqui e veja como</b></div><em>»</em></a>
+    </div>
+  </div>
+</div>
+<script>(()=>{const e=document.getElementById("carta"),t=()=>{e.classList.contains("saindo")||(e.classList.add("saindo"),setTimeout(()=>e.classList.add("fora"),430))};e.querySelector(".x").onclick=t,e.querySelector(".web").onclick=t,e.addEventListener("click",i=>{i.target===e&&t()}),addEventListener("keydown",e=>{"Escape"===e.key&&t()});document.getElementById("linkRenda").onclick=e=>{e.preventDefault(),document.getElementById("rendaTxt").textContent="Em breve. Fique de olho."};const i=document.getElementById("cartaRede"),n=i.getContext("2d");let o,a,c=[];const d=()=>{const e=i.getBoundingClientRect();o=i.width=e.width*devicePixelRatio,a=i.height=e.height*devicePixelRatio,c=Array.from({length:46},()=>({x:Math.random()*o,y:Math.random()*a,vx:.35*(Math.random()-.5)*devicePixelRatio,vy:.35*(Math.random()-.5)*devicePixelRatio}))};d(),addEventListener("resize",d);const l=130*devicePixelRatio;!function t(){if(!e.classList.contains("fora")){n.clearRect(0,0,o,a);for(const e of c)e.x+=e.vx,e.y+=e.vy,(e.x<0||e.x>o)&&(e.vx*=-1),(e.y<0||e.y>a)&&(e.vy*=-1);for(let e=0;e<c.length;e++)for(let t=e+1;t<c.length;t++){const i=c[e],o=c[t],a=Math.hypot(i.x-o.x,i.y-o.y);a<l&&(n.strokeStyle=`rgba(96,165,250,${.45*(1-a/l)})`,n.lineWidth=devicePixelRatio,n.beginPath(),n.moveTo(i.x,i.y),n.lineTo(o.x,o.y),n.stroke())}for(const e of c)n.fillStyle="#60a5fa",n.beginPath(),n.arc(e.x,e.y,2*devicePixelRatio,0,7),n.fill();requestAnimationFrame(t)}}()})();</script>
+</body>
+</html>

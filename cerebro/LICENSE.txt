@@ -1,0 +1,14 @@
+BRAIN·THIAGO · Cérebro Digital (versão experimental)
+© 2026 Thiago Martins · BRAIN·THIAGO · Todos os direitos reservados. Cópia, redistribuição ou uso comercial proibidos sem autorização.
+
+LICENÇA DE USO PESSOAL, NÃO EXCLUSIVA E INTRANSFERÍVEL
+
+1. Este software, seu código, layout, textos, nomes, marcas e conteúdo são obra
+   protegida pela Lei 9.610/98 (direitos autorais) e pela Lei 9.609/98 (programa
+   de computador). Todos os direitos pertencem ao autor.
+2. É permitido: abrir, usar e testar esta versão gratuita para fins pessoais e de avaliação.
+3. É proibido, sem autorização por escrito do autor: copiar, modificar, descompilar,
+   desofuscar, redistribuir, revender, sublicenciar, publicar como próprio ou usar
+   qualquer parte deste material em produto ou serviço comercial.
+4. Versões que geram renda são vendidas separadamente, com licença própria.
+5. O uso deste software implica a aceitação destes termos.
